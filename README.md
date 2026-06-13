@@ -81,7 +81,6 @@ credit-risk-streamlit-app/
 ├── loan_approval_data.csv          # Raw dataset
 ├── CreditWise - Loan Approval System.ipynb  # Full ML notebook
 ├── requirements.txt                # Python dependencies
-├── .gitignore                      # Git ignore rules
 └── README.md                       # Project documentation
 ```
 
@@ -112,22 +111,6 @@ credit-risk-streamlit-app/
 - Key risk factor visual bars
 - All-models prediction comparison
 - Personalized improvement tips
-
----
-
-## ⚙️ Run Locally
-
-```bash
-# 1. Clone the repo
-git clone https://github.com/paramramit305-a11y/credit-risk-streamlit-app.git
-cd credit-risk-streamlit-app
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Run the app
-streamlit run app.py
-```
 
 ---
 
