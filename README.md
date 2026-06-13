@@ -9,7 +9,7 @@
 
 > An end-to-end Machine Learning web application that predicts loan approval eligibility with real-time probability scoring — built with Scikit-learn and deployed on Streamlit Cloud.
 
-🔗 **[Live App](https://credit-risk-app-app-qnfzw2ntuscz6f2nvssjmv.streamlit.app)**
+🔗 **[Live App](https://creditwise-loan-prediction-system-rataweq8ipmgdchue9utbn.streamlit.app/)**
 
 </div>
 
@@ -182,8 +182,8 @@ plotly>=5.13.0
 
 **Harsh Chaudhary**
 
-[![GitHub](https://img.shields.io/badge/GitHub-paramramit305--a11y-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-v16)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Parmar%20Amit-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-chaudhary-6ba5b8395/)
+[![GitHub](https://img.shields.io/badge/GitHub-Harsh?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-v16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harsh?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-chaudhary-6ba5b8395/)
 
 </div>
 
